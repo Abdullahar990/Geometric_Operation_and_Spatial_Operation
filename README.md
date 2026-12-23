@@ -2,7 +2,7 @@
 
 Practice with histograms, equalisation, resizing, translation, rotation, noise, blurring, Sobel filters and Otsu thresholding.
 
-**More:** https://portfolio-zeta-flame-50.vercel.app/notebooks
+**More:** https://m-abdullah-ab.vercel.app/notebooks
 
 ![Saved output of the notebook](output.png)
 
